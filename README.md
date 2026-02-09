@@ -1,4 +1,4 @@
-# My second portfolio site
+# My second portfolio site (not updated since long time)
 
 ##### Hi, This is [Naimur Rahman](https://www.linkedin.com/in/mohammad-naimur-rahman/). After over 2.5 years of working in the web development field (Till 2023), I hadto update my portfolio frequent times. So I thoguht, why not making a new portfolio, so there it is.
 
